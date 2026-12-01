@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Student Registration | MCA Department</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <h2>Student Registration</h2>
+    <form action="/register" method="POST">
+      <label for="name">Full name</label>
+      <input id="name" type="text" name="name" placeholder="Enter Name" maxlength="120" autocomplete="name" required>
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" placeholder="Enter Email" autocomplete="email" required>
+      <label for="password">Create password (minimum 8 characters)</label>
+      <input id="password" type="password" name="password" placeholder="Create Password" minlength="8" autocomplete="new-password" required>
+      <button type="submit">Register</button>
+    </form>
+    <p>Already registered? <a href="/login.html">Login here</a></p>
+    <p><a class="back-link" href="/">Back to home</a></p>
+  </main>
+</body>
+</html>
